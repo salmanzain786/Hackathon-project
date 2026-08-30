@@ -1,0 +1,1159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Services | QuickServe</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link
+        rel="stylesheet"
+        href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+<!--  NAVBAR  -->
+
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top">
+
+    <div class="container">
+
+        <a
+            class="navbar-brand fw-bold fs-3"
+            href="index.html">
+
+            <span class="brand-icon">
+                <i class="bi bi-lightning-charge-fill"></i>
+            </span>
+
+            QuickServe
+
+        </a>
+
+
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#mainNavbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+
+        <div
+            class="collapse navbar-collapse"
+            id="mainNavbar">
+
+            <ul
+                class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="index.html">
+
+                        Home
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link active"
+                        href="services.html">
+
+                        Services
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="nav-link"
+                        href="login.html">
+
+                        Login
+
+                    </a>
+
+                </li>
+
+
+                <li class="nav-item">
+
+                    <a
+                        class="btn btn-primary px-4"
+                        href="register.html">
+
+                        Get Started
+
+                    </a>
+
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+
+<!-- PAGE HEADER -->
+
+<section class="py-5 bg-light">
+
+    <div class="container text-center">
+
+        <span class="section-label">
+            OUR SERVICES
+        </span>
+
+        <h1 class="display-5 fw-bold mt-3">
+
+            Find the Right Service for You
+
+        </h1>
+
+        <p class="text-muted mx-auto"
+           style="max-width: 650px;">
+
+            Choose from trusted local professionals
+            and book the service you need quickly
+            and easily.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!--  SERVICES  -->
+
+<section class="py-5">
+
+    <div class="container">
+
+
+        <!-- SEARCH -->
+
+        <div class="row justify-content-center mb-4">
+
+            <div class="col-lg-7">
+
+                <div class="input-group search-box">
+
+                    <span class="input-group-text bg-white">
+
+                        <i class="bi bi-search"></i>
+
+                    </span>
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        class="form-control"
+                        placeholder="Search services or providers...">
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- FILTER BUTTONS -->
+
+        <div
+            class="d-flex flex-wrap
+                   justify-content-center
+                   gap-2 mb-5">
+
+            <button
+                class="btn btn-primary filter-btn active"
+                data-category="all">
+
+                All
+
+            </button>
+
+
+            <button
+                class="btn btn-outline-primary filter-btn"
+                data-category="Electrician">
+
+                <i class="bi bi-lightning-charge me-1"></i>
+
+                Electrician
+
+            </button>
+
+
+            <button
+                class="btn btn-outline-primary filter-btn"
+                data-category="Plumber">
+
+                <i class="bi bi-droplet me-1"></i>
+
+                Plumber
+
+            </button>
+
+
+            <button
+                class="btn btn-outline-primary filter-btn"
+                data-category="Cleaning">
+
+                <i class="bi bi-stars me-1"></i>
+
+                Cleaning
+
+            </button>
+
+
+            <button
+                class="btn btn-outline-primary filter-btn"
+                data-category="AC Repair">
+
+                <i class="bi bi-snow me-1"></i>
+
+                AC Repair
+
+            </button>
+
+
+            <button
+                class="btn btn-outline-primary filter-btn"
+                data-category="Painter">
+
+                <i class="bi bi-paint-bucket me-1"></i>
+
+                Painter
+
+            </button>
+
+
+            <button
+                class="btn btn-outline-primary filter-btn"
+                data-category="Beauty">
+
+                <i class="bi bi-heart me-1"></i>
+
+                Beauty
+
+            </button>
+
+        </div>
+
+
+
+        <!-- PROVIDER CARDS -->
+
+        <div
+            id="servicesContainer"
+            class="row g-4">
+
+
+            <!-- PROVIDER 1 -->
+
+            <div
+                class="col-md-6 col-lg-4 service-card-item"
+                data-category="Electrician"
+                data-search="electrician ali electric services electrical repair fan installation wiring">
+
+                <div class="card provider-card h-100 border-0 shadow-sm">
+
+                    <div class="position-relative">
+
+                        <img
+                            src="assets/images/electronic.avif"
+                            class="card-img-top provider-card-image"
+                            alt="Ali Electric Services">
+
+                        <span
+                            class="provider-badge">
+
+                            Available
+
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-body p-4">
+
+                        <span class="provider-category">
+
+                            Electrician
+
+                        </span>
+
+                        <h4 class="fw-bold mt-2">
+
+                            Ali Electric Services
+
+                        </h4>
+
+                        <p class="text-muted">
+
+                            Professional electrical installation,
+                            repair and maintenance services.
+
+                        </p>
+
+
+                        <div class="rating mb-2">
+
+                            <i class="bi bi-star-fill"></i>
+
+                            4.8
+
+                            <span class="text-muted">
+                                / 5.0
+                            </span>
+
+                        </div>
+
+
+                        <p class="small text-muted mb-3">
+
+                            <i class="bi bi-geo-alt me-1"></i>
+
+                            North Karachi
+
+                        </p>
+
+
+                        <div class="d-flex gap-2">
+
+                            <a
+                                href="provider-details.html?id=provider-1"
+                                class="btn btn-outline-primary flex-fill">
+
+                                View Details
+
+                            </a>
+
+
+                            <a
+                                href="booking.html?provider=provider-1"
+                                class="btn btn-primary flex-fill">
+
+                                Book Now
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PROVIDER 2 -->
+
+            <div
+                class="col-md-6 col-lg-4 service-card-item"
+                data-category="Plumber"
+                data-search="plumber ahmed plumbing pipe repair water leakage tap bathroom">
+
+                <div class="card provider-card h-100 border-0 shadow-sm">
+
+                    <div class="position-relative">
+
+                        <img
+                            src="assets/images/plumber.avif"
+                            class="card-img-top provider-card-image"
+                            alt="Ahmed Plumbing">
+
+                        <span class="provider-badge">
+
+                            Available
+
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-body p-4">
+
+                        <span class="provider-category">
+
+                            Plumber
+
+                        </span>
+
+                        <h4 class="fw-bold mt-2">
+
+                            Ahmed Plumbing
+
+                        </h4>
+
+                        <p class="text-muted">
+
+                            Professional plumbing repair,
+                            installation and maintenance.
+
+                        </p>
+
+
+                        <div class="rating mb-2">
+
+                            <i class="bi bi-star-fill"></i>
+
+                            4.7
+
+                            <span class="text-muted">
+                                / 5.0
+                            </span>
+
+                        </div>
+
+
+                        <p class="small text-muted mb-3">
+
+                            <i class="bi bi-geo-alt me-1"></i>
+
+                            Gulshan-e-Iqbal
+
+                        </p>
+
+
+                        <div class="d-flex gap-2">
+
+                            <a
+                                href="provider-details.html?id=provider-2"
+                                class="btn btn-outline-primary flex-fill">
+
+                                View Details
+
+                            </a>
+
+
+                            <a
+                                href="booking.html?provider=provider-2"
+                                class="btn btn-primary flex-fill">
+
+                                Book Now
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PROVIDER 3 -->
+
+            <div
+                class="col-md-6 col-lg-4 service-card-item"
+                data-category="Cleaning"
+                data-search="cleaning sana cleaning services home deep kitchen office">
+
+                <div class="card provider-card h-100 border-0 shadow-sm">
+
+                    <div class="position-relative">
+
+                        <img
+                            src="assets/images/cleaning.avif"
+                            class="card-img-top provider-card-image"
+                            alt="Sana Cleaning Services">
+
+                        <span class="provider-badge">
+
+                            Available
+
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-body p-4">
+
+                        <span class="provider-category">
+
+                            Cleaning
+
+                        </span>
+
+                        <h4 class="fw-bold mt-2">
+
+                            Sana Cleaning Services
+
+                        </h4>
+
+                        <p class="text-muted">
+
+                            Professional home and office
+                            cleaning services.
+
+                        </p>
+
+
+                        <div class="rating mb-2">
+
+                            <i class="bi bi-star-fill"></i>
+
+                            4.9
+
+                            <span class="text-muted">
+                                / 5.0
+                            </span>
+
+                        </div>
+
+
+                        <p class="small text-muted mb-3">
+
+                            <i class="bi bi-geo-alt me-1"></i>
+
+                            Nazimabad
+
+                        </p>
+
+
+                        <div class="d-flex gap-2">
+
+                            <a
+                                href="provider-details.html?id=provider-3"
+                                class="btn btn-outline-primary flex-fill">
+
+                                View Details
+
+                            </a>
+
+
+                            <a
+                                href="booking.html?provider=provider-3"
+                                class="btn btn-primary flex-fill">
+
+                                Book Now
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PROVIDER 4 -->
+
+            <div
+                class="col-md-6 col-lg-4 service-card-item"
+                data-category="AC Repair"
+                data-search="ac repair hamza ac care service gas refilling installation">
+
+                <div class="card provider-card h-100 border-0 shadow-sm">
+
+                    <div class="position-relative">
+
+                        <img
+                            src="assets/images/ac.avif"
+                            class="card-img-top provider-card-image"
+                            alt="Hamza AC Care">
+
+                        <span class="provider-badge">
+
+                            Available
+
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-body p-4">
+
+                        <span class="provider-category">
+
+                            AC Repair
+
+                        </span>
+
+                        <h4 class="fw-bold mt-2">
+
+                            Hamza AC Care
+
+                        </h4>
+
+                        <p class="text-muted">
+
+                            Reliable AC repair and
+                            maintenance solutions.
+
+                        </p>
+
+
+                        <div class="rating mb-2">
+
+                            <i class="bi bi-star-fill"></i>
+
+                            4.6
+
+                            <span class="text-muted">
+                                / 5.0
+                            </span>
+
+                        </div>
+
+
+                        <p class="small text-muted mb-3">
+
+                            <i class="bi bi-geo-alt me-1"></i>
+
+                            FB Area
+
+                        </p>
+
+
+                        <div class="d-flex gap-2">
+
+                            <a
+                                href="provider-details.html?id=provider-4"
+                                class="btn btn-outline-primary flex-fill">
+
+                                View Details
+
+                            </a>
+
+
+                            <a
+                                href="booking.html?provider=provider-4"
+                                class="btn btn-primary flex-fill">
+
+                                Book Now
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PROVIDER 5 -->
+
+            <div
+                class="col-md-6 col-lg-4 service-card-item"
+                data-category="Painter"
+                data-search="painter usman home paint interior exterior wall color">
+
+                <div class="card provider-card h-100 border-0 shadow-sm">
+
+                    <div class="position-relative">
+
+                        <img
+                            src="assets/images/home-paint.avif"
+                            class="card-img-top provider-card-image"
+                            alt="Usman Home Paint">
+
+                        <span class="provider-badge">
+
+                            Available
+
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-body p-4">
+
+                        <span class="provider-category">
+
+                            Painter
+
+                        </span>
+
+                        <h4 class="fw-bold mt-2">
+
+                            Usman Home Paint
+
+                        </h4>
+
+                        <p class="text-muted">
+
+                            Quality interior and exterior
+                            painting services.
+
+                        </p>
+
+
+                        <div class="rating mb-2">
+
+                            <i class="bi bi-star-fill"></i>
+
+                            4.8
+
+                            <span class="text-muted">
+                                / 5.0
+                            </span>
+
+                        </div>
+
+
+                        <p class="small text-muted mb-3">
+
+                            <i class="bi bi-geo-alt me-1"></i>
+
+                            North Nazimabad
+
+                        </p>
+
+
+                        <div class="d-flex gap-2">
+
+                            <a
+                                href="provider-details.html?id=provider-5"
+                                class="btn btn-outline-primary flex-fill">
+
+                                View Details
+
+                            </a>
+
+
+                            <a
+                                href="booking.html?provider=provider-5"
+                                class="btn btn-primary flex-fill">
+
+                                Book Now
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PROVIDER 6 -->
+
+            <div
+                class="col-md-6 col-lg-4 service-card-item"
+                data-category="Beauty"
+                data-search="beauty zara beauty services facial makeup hair manicure pedicure">
+
+                <div class="card provider-card h-100 border-0 shadow-sm">
+
+                    <div class="position-relative">
+
+                        <img
+                            src="assets/images/beauty.avif"
+                            class="card-img-top provider-card-image"
+                            alt="Zara Beauty Services">
+
+                        <span class="provider-badge">
+
+                            Available
+
+                        </span>
+
+                    </div>
+
+
+                    <div class="card-body p-4">
+
+                        <span class="provider-category">
+
+                            Beauty
+
+                        </span>
+
+                        <h4 class="fw-bold mt-2">
+
+                            Zara Beauty Services
+
+                        </h4>
+
+                        <p class="text-muted">
+
+                            Professional beauty and
+                            personal care services.
+
+                        </p>
+
+
+                        <div class="rating mb-2">
+
+                            <i class="bi bi-star-fill"></i>
+
+                            4.9
+
+                            <span class="text-muted">
+                                / 5.0
+                            </span>
+
+                        </div>
+
+
+                        <p class="small text-muted mb-3">
+
+                            <i class="bi bi-geo-alt me-1"></i>
+
+                            Gulshan-e-Iqbal
+
+                        </p>
+
+
+                        <div class="d-flex gap-2">
+
+                            <a
+                                href="provider-details.html?id=provider-6"
+                                class="btn btn-outline-primary flex-fill">
+
+                                View Details
+
+                            </a>
+
+
+                            <a
+                                href="booking.html?provider=provider-6"
+                                class="btn btn-primary flex-fill">
+
+                                Book Now
+
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- NO RESULTS -->
+
+        <div
+            id="noResults"
+            class="text-center py-5 d-none">
+
+            <i
+                class="bi bi-search display-4 text-muted">
+            </i>
+
+            <h4 class="fw-bold mt-3">
+
+                No Services Found
+
+            </h4>
+
+            <p class="text-muted">
+
+                Try another service or provider name.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!--  FOOTER  -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <div class="col-lg-5">
+
+                <h4 class="fw-bold">
+
+                    <i class="bi bi-lightning-charge-fill"></i>
+
+                    QuickServe
+
+                </h4>
+
+                <p>
+
+                    Connecting customers with trusted
+                    local service providers.
+
+                </p>
+
+            </div>
+
+
+            <div class="col-lg-3">
+
+                <h6>Quick Links</h6>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="services.html">
+                    Services
+                </a>
+
+                <a href="login.html">
+                    Login
+                </a>
+
+            </div>
+
+
+            <div class="col-lg-4">
+
+                <h6>
+                    Need a service?
+                </h6>
+
+                <p>
+
+                    Find a professional and book your
+                    service today.
+
+                </p>
+
+                <a
+                    href="register.html"
+                    class="btn btn-primary">
+
+                    Get Started
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <hr>
+
+
+        <div class="text-center">
+
+            <small>
+
+                © 2026 QuickServe.
+                All rights reserved.
+
+            </small>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+
+<!-- Bootstrap JS -->
+
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+<!-- Services JS -->
+
+<script>
+
+const searchInput =
+    document.getElementById("searchInput");
+
+const filterButtons =
+    document.querySelectorAll(".filter-btn");
+
+const serviceCards =
+    document.querySelectorAll(".service-card-item");
+
+const noResults =
+    document.getElementById("noResults");
+
+
+let activeCategory = "all";
+
+
+
+//    FILTER SERVICES
+
+
+function filterServices() {
+
+    const searchTerm =
+        searchInput.value
+            .toLowerCase()
+            .trim();
+
+
+    let visibleCount = 0;
+
+
+    serviceCards.forEach(card => {
+
+        const category =
+            card.dataset.category;
+
+        const searchData =
+            card.dataset.search.toLowerCase();
+
+
+        const categoryMatch =
+            activeCategory === "all" ||
+            category === activeCategory;
+
+
+        const searchMatch =
+            searchData.includes(searchTerm);
+
+
+        if (
+            categoryMatch &&
+            searchMatch
+        ) {
+
+            card.classList.remove("d-none");
+
+            visibleCount++;
+
+        } else {
+
+            card.classList.add("d-none");
+
+        }
+
+    });
+
+
+    if (visibleCount === 0) {
+
+        noResults.classList.remove("d-none");
+
+    } else {
+
+        noResults.classList.add("d-none");
+
+    }
+
+}
+
+
+
+//    SEARCH
+
+
+searchInput.addEventListener(
+    "input",
+    filterServices
+);
+
+
+//    CATEGORY FILTER
+
+
+filterButtons.forEach(button => {
+
+    button.addEventListener(
+        "click",
+        () => {
+
+            filterButtons.forEach(btn => {
+
+                btn.classList.remove("active");
+
+                btn.classList.remove(
+                    "btn-primary"
+                );
+
+                btn.classList.add(
+                    "btn-outline-primary"
+                );
+
+            });
+
+
+            button.classList.add("active");
+
+            button.classList.remove(
+                "btn-outline-primary"
+            );
+
+            button.classList.add(
+                "btn-primary"
+            );
+
+
+            activeCategory =
+                button.dataset.category;
+
+
+            filterServices();
+
+        }
+    );
+
+});
+
+</script>
+
+
+</body>
+
+</html>
+
